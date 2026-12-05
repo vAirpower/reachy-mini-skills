@@ -1,0 +1,12 @@
+{
+  "name": "reachy-mini-skills",
+  "description": "Community skills that help you assemble, set up, and troubleshoot the Reachy Mini robot",
+  "owner": { "name": "vAirpower" },
+  "plugins": [
+    {
+      "name": "reachy-mini-setup",
+      "source": "./",
+      "description": "Assembly, first boot, Wi-Fi/USB setup, and troubleshooting guide for Reachy Mini (Wireless and Lite)"
+    }
+  ]
+}
